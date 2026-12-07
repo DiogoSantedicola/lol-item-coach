@@ -1,0 +1,35 @@
+:root {
+    --cor-fundo: #0B111B;
+    --cor-secundaria: #121E2D;
+    --cor-dourada: #C8AA6E;
+    --cor-destaque: #0AC8B9;
+    --cor-texto: #F0F2F5;
+    --cor-texto-secundario: #8995A5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: 'Inter', sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+}
+
+.logo span {
+    color: var(--cor-dourada);
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+}
